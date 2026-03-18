@@ -1,0 +1,14 @@
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\bin\Debug\net8.0\Daily Report Assignment.exe
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\bin\Debug\net8.0\Daily Report Assignment.deps.json
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\bin\Debug\net8.0\Daily Report Assignment.runtimeconfig.json
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\bin\Debug\net8.0\Daily Report Assignment.dll
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\bin\Debug\net8.0\Daily Report Assignment.pdb
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.AssemblyInfoInputs.cache
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.AssemblyInfo.cs
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.csproj.CoreCompileInputs.cache
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.dll
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\refint\Daily Report Assignment.dll
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.pdb
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\Daily Report Assignment.genruntimeconfig.cache
+C:\Users\sprt6\OneDrive\Desktop\Basic_C#_Programs\Daily Report Assignment\Daily Report Assignment\obj\Debug\net8.0\ref\Daily Report Assignment.dll
